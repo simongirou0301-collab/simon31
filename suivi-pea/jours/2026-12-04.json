@@ -1,0 +1,758 @@
+{
+ "date": "2026-12-04",
+ "label": "vendredi 4 décembre 2026",
+ "updatedAt": "2026-12-04T17:32:28Z",
+ "resume": "Les puces chutent après un article sur un ralentissement d'OpenAI et un possible retard dans les comptes de Nvidia, tandis que l'Europe résiste. Nasdaq 100 −2,3 % en euros, Monde −1,1 %, Europe −0,1 %.",
+ "etfs": [
+  {
+   "id": "global",
+   "short": "Monde",
+   "name": "PEA Global (MSCI ACWI)",
+   "proxy": "ACWI",
+   "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF ACWI (même indice, coté en dollars).",
+   "day": -1.13,
+   "holdingsDate": "2026-11-27",
+   "total": "≈ 2 500 entreprises",
+   "holdings": [
+    {
+     "s": "AAPL",
+     "n": "Apple",
+     "w": 5.42,
+     "c": 0.43,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "MSFT",
+     "n": "Microsoft",
+     "w": 3.58,
+     "c": -3.25,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "NVDA",
+     "n": "Nvidia",
+     "w": 3.56,
+     "c": -7.91,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AMZN",
+     "n": "Amazon",
+     "w": 2.53,
+     "c": -1.94,
+     "sec": "Commerce",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "TSM",
+     "n": "TSMC",
+     "w": 1.68,
+     "c": null,
+     "sec": "Tech",
+     "pays": "Taïwan"
+    },
+    {
+     "s": "GOOGL",
+     "n": "Alphabet A",
+     "w": 1.66,
+     "c": -1.2,
+     "sec": "Communication",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AVGO",
+     "n": "Broadcom",
+     "w": 1.45,
+     "c": -7.77,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "META",
+     "n": "Meta",
+     "w": 1.42,
+     "c": 1.08,
+     "sec": "Communication",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "GOOG",
+     "n": "Alphabet C",
+     "w": 1.31,
+     "c": -1.17,
+     "sec": "Communication",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "TSLA",
+     "n": "Tesla",
+     "w": 1.18,
+     "c": -3.01,
+     "sec": "Auto",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "LLY",
+     "n": "Eli Lilly",
+     "w": 1.15,
+     "c": 3.13,
+     "sec": "Santé",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "JPM",
+     "n": "JPMorgan",
+     "w": 0.88,
+     "c": -0.4,
+     "sec": "Finance",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "BRK.B",
+     "n": "Berkshire Hathaway",
+     "w": 0.84,
+     "c": 1.05,
+     "sec": "Finance",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "MU",
+     "n": "Micron",
+     "w": 0.75,
+     "c": -4.31,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "V",
+     "n": "Visa",
+     "w": 0.73,
+     "c": 0.25,
+     "sec": "Finance",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AMD",
+     "n": "AMD",
+     "w": 0.71,
+     "c": -8.19,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "XOM",
+     "n": "ExxonMobil",
+     "w": 0.68,
+     "c": 0.49,
+     "sec": "Énergie",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "JNJ",
+     "n": "Johnson & Johnson",
+     "w": 0.68,
+     "c": 1.12,
+     "sec": "Santé",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "SMSN",
+     "n": "Samsung",
+     "w": 0.64,
+     "c": -6.07,
+     "sec": "Tech",
+     "pays": "Corée du Sud"
+    },
+    {
+     "s": "WMT",
+     "n": "Walmart",
+     "w": 0.6,
+     "c": 0.86,
+     "sec": "Commerce",
+     "pays": "États-Unis"
+    }
+   ],
+   "eur": {
+    "isin": "FR0014017NX3",
+    "ticker": "GPEA",
+    "lsId": 4996087,
+    "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
+    "close": 5.0695,
+    "prev": 5.1275,
+    "day": -1.13,
+    "date": "2026-12-04"
+   }
+  },
+  {
+   "id": "nasdaq",
+   "short": "Nasdaq 100",
+   "name": "PEA Nasdaq 100",
+   "proxy": "QQQ",
+   "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF QQQ (même indice, coté en dollars).",
+   "day": -2.27,
+   "holdingsDate": "2026-11-27",
+   "total": "100 entreprises",
+   "holdings": [
+    {
+     "s": "AAPL",
+     "n": "Apple",
+     "w": 9.03,
+     "c": 0.43,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "MSFT",
+     "n": "Microsoft",
+     "w": 6.32,
+     "c": -3.25,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "NVDA",
+     "n": "Nvidia",
+     "w": 6.26,
+     "c": -7.91,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AMZN",
+     "n": "Amazon",
+     "w": 4.73,
+     "c": -1.94,
+     "sec": "Commerce",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "TSLA",
+     "n": "Tesla",
+     "w": 3.63,
+     "c": -3.01,
+     "sec": "Auto",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "MU",
+     "n": "Micron",
+     "w": 3.48,
+     "c": -4.31,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AMD",
+     "n": "AMD",
+     "w": 3.3,
+     "c": -8.19,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "META",
+     "n": "Meta",
+     "w": 3.23,
+     "c": 1.08,
+     "sec": "Communication",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "WMT",
+     "n": "Walmart",
+     "w": 3.08,
+     "c": 0.86,
+     "sec": "Commerce",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "GOOGL",
+     "n": "Alphabet A",
+     "w": 2.78,
+     "c": -1.2,
+     "sec": "Communication",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "SPCX",
+     "n": "SpaceX",
+     "w": 2.73,
+     "c": null,
+     "sec": "Industrie",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "GOOG",
+     "n": "Alphabet C",
+     "w": 2.6,
+     "c": -1.17,
+     "sec": "Communication",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AVGO",
+     "n": "Broadcom",
+     "w": 2.56,
+     "c": -7.77,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "COST",
+     "n": "Costco",
+     "w": 2.32,
+     "c": 1.5,
+     "sec": "Commerce",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "PLTR",
+     "n": "Palantir",
+     "w": 1.89,
+     "c": -1.23,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "CSCO",
+     "n": "Cisco",
+     "w": 1.82,
+     "c": 0.02,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "INTC",
+     "n": "Intel",
+     "w": 1.44,
+     "c": -5.53,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "PANW",
+     "n": "Palo Alto Networks",
+     "w": 1.42,
+     "c": -0.52,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "TXN",
+     "n": "Texas Instruments",
+     "w": 1.23,
+     "c": -2.65,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AMGN",
+     "n": "Amgen",
+     "w": 1.22,
+     "c": 2.15,
+     "sec": "Santé",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AMAT",
+     "n": "Applied Materials",
+     "w": 1.22,
+     "c": -5.21,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "NFLX",
+     "n": "Netflix",
+     "w": 1.21,
+     "c": -0.74,
+     "sec": "Communication",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "LIN",
+     "n": "Linde",
+     "w": 1.17,
+     "c": 0.31,
+     "sec": "Industrie",
+     "pays": "Royaume-Uni"
+    },
+    {
+     "s": "LRCX",
+     "n": "Lam Research",
+     "w": 1.15,
+     "c": -5.28,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "CRWD",
+     "n": "CrowdStrike",
+     "w": 1.06,
+     "c": -2.58,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    }
+   ],
+   "eur": {
+    "isin": "FR0011871110",
+    "ticker": "PUST",
+    "lsId": 1371888,
+    "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
+    "close": 100.06,
+    "prev": 102.38,
+    "day": -2.27,
+    "date": "2026-12-04"
+   }
+  },
+  {
+   "id": "europe",
+   "short": "Europe",
+   "name": "PEA MSCI Europe",
+   "proxy": "IEUR",
+   "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF IEUR (actions européennes, coté en dollars).",
+   "day": -0.06,
+   "holdingsDate": "2026-11-27",
+   "total": "≈ 400 entreprises",
+   "holdings": [
+    {
+     "s": "ASML",
+     "n": "ASML",
+     "w": 3.4,
+     "c": -2.28,
+     "sec": "Tech",
+     "pays": "Pays-Bas"
+    },
+    {
+     "s": "ROG",
+     "n": "Roche",
+     "w": 2.27,
+     "c": -0.12,
+     "sec": "Santé",
+     "pays": "Suisse"
+    },
+    {
+     "s": "HSBA",
+     "n": "HSBC",
+     "w": 1.91,
+     "c": -1.07,
+     "sec": "Finance",
+     "pays": "Royaume-Uni"
+    },
+    {
+     "s": "NOVN",
+     "n": "Novartis",
+     "w": 1.88,
+     "c": 1.94,
+     "sec": "Santé",
+     "pays": "Suisse"
+    },
+    {
+     "s": "AZN",
+     "n": "AstraZeneca",
+     "w": 1.85,
+     "c": 1.52,
+     "sec": "Santé",
+     "pays": "Royaume-Uni"
+    },
+    {
+     "s": "SHEL",
+     "n": "Shell",
+     "w": 1.84,
+     "c": -0.21,
+     "sec": "Énergie",
+     "pays": "Royaume-Uni"
+    },
+    {
+     "s": "NESN",
+     "n": "Nestlé",
+     "w": 1.8,
+     "c": 1.23,
+     "sec": "Conso",
+     "pays": "Suisse"
+    },
+    {
+     "s": "SAP",
+     "n": "SAP",
+     "w": 1.45,
+     "c": 2.71,
+     "sec": "Tech",
+     "pays": "Allemagne"
+    },
+    {
+     "s": "SIE",
+     "n": "Siemens",
+     "w": 1.34,
+     "c": -0.54,
+     "sec": "Industrie",
+     "pays": "Allemagne"
+    },
+    {
+     "s": "ALV",
+     "n": "Allianz",
+     "w": 1.29,
+     "c": 0.71,
+     "sec": "Finance",
+     "pays": "Allemagne"
+    },
+    {
+     "s": "SAN",
+     "n": "Santander",
+     "w": 1.14,
+     "c": -1.86,
+     "sec": "Finance",
+     "pays": "Espagne"
+    },
+    {
+     "s": "TTE",
+     "n": "TotalEnergies",
+     "w": 1.11,
+     "c": -0.46,
+     "sec": "Énergie",
+     "pays": "France"
+    },
+    {
+     "s": "IBE",
+     "n": "Iberdrola",
+     "w": 1.05,
+     "c": 0.46,
+     "sec": "Services publics",
+     "pays": "Espagne"
+    },
+    {
+     "s": "RR",
+     "n": "Rolls-Royce",
+     "w": 0.96,
+     "c": -1.29,
+     "sec": "Industrie",
+     "pays": "Royaume-Uni"
+    },
+    {
+     "s": "ULVR",
+     "n": "Unilever",
+     "w": 0.95,
+     "c": 1.45,
+     "sec": "Conso",
+     "pays": "Royaume-Uni"
+    },
+    {
+     "s": "UBSG",
+     "n": "UBS",
+     "w": 0.95,
+     "c": -0.81,
+     "sec": "Finance",
+     "pays": "Suisse"
+    },
+    {
+     "s": "BBVA",
+     "n": "BBVA",
+     "w": 0.91,
+     "c": -1.76,
+     "sec": "Finance",
+     "pays": "Espagne"
+    },
+    {
+     "s": "SU",
+     "n": "Schneider Electric",
+     "w": 0.88,
+     "c": -2.77,
+     "sec": "Industrie",
+     "pays": "France"
+    }
+   ],
+   "eur": {
+    "isin": "FR0013412038",
+    "ticker": "PCEU",
+    "lsId": 1371936,
+    "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
+    "close": 40.755,
+    "prev": 40.78,
+    "day": -0.06,
+    "date": "2026-12-04"
+   }
+  }
+ ],
+ "news": [
+  {
+   "id": "puces",
+   "sens": "down",
+   "titre": "Les puces dégringolent",
+   "texte": "Nvidia −7,9 %, AMD −8,2 %, Broadcom −7,8 %, Intel −5,5 %, Lam Research −5,3 %, Micron −4,3 % ; ASML −2,3 % à Amsterdam. Selon le Wall Street Journal, les revenus d'OpenAI ont fini novembre environ 20 % sous son objectif interne, ce qui ravive les doutes sur la rentabilité des dépenses dans l'IA.",
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "INTC",
+    "LRCX",
+    "MU",
+    "ASML"
+   ],
+   "etfs": [
+    "nasdaq",
+    "global",
+    "europe"
+   ],
+   "source": "Reuters via Investing.com, StockTitan, stockanalysis (4 déc.)"
+  },
+  {
+   "id": "nvidia",
+   "sens": "down",
+   "titre": "Nvidia pourrait retarder ses comptes",
+   "texte": "Selon Semafor, Nvidia devrait reporter le dépôt de son rapport trimestriel, attendu vendredi ; la directrice financière avait évoqué des vérifications supplémentaires sur des risques à déclarer. Nvidia n'a pas commenté.",
+   "tickers": [
+    "NVDA"
+   ],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ],
+   "source": "Semafor via Breitbart, CNBC via StockTitan (4 déc.)"
+  },
+  {
+   "id": "emploi",
+   "sens": "up",
+   "titre": "L'emploi américain recule",
+   "texte": "Les États-Unis perdent 6 000 emplois en novembre (environ 90 000 créations attendues) ; le chômage baisse à 4 %. Les taux reculent, le 10 ans revenant vers 5 %. Une hausse de taux de la Fed le 9 décembre reste attendue, mais les paris sur une hausse plus forte reculent.",
+   "tickers": [],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ],
+   "source": "StockAnalysis, InvestingCube (4 déc.)"
+  },
+  {
+   "id": "defensives",
+   "sens": "up",
+   "titre": "Repli vers les valeurs défensives",
+   "texte": "En Europe, la santé et l'alimentation progressent : Novartis +1,9 %, AstraZeneca +1,5 %, Unilever +1,5 %, Nestlé +1,2 %. SAP +2,7 % ; Schneider Electric −2,8 % avec les valeurs liées à l'IA. Aux États-Unis, Eli Lilly +3,1 % et Amgen +2,2 %.",
+   "tickers": [
+    "NOVN",
+    "AZN",
+    "ULVR",
+    "NESN",
+    "SAP",
+    "SU",
+    "LLY",
+    "AMGN"
+   ],
+   "etfs": [
+    "europe",
+    "global"
+   ],
+   "source": "Reuters via Investing.com, TradingEconomics, stockanalysis (4 déc.)"
+  },
+  {
+   "id": "asie",
+   "sens": "down",
+   "titre": "Séoul plonge de 5 %",
+   "texte": "Le Kospi chute de 5 % et met fin à six séances de hausse ; Samsung −6,1 %. Tokyo recule de 2,7 %, dans le même mouvement de ventes sur l'IA.",
+   "tickers": [
+    "SMSN"
+   ],
+   "etfs": [
+    "global"
+   ],
+   "source": "Korea JoongAng Daily, AP (4 déc.)"
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-12-09",
+   "type": "banque",
+   "titre": "Réserve fédérale (Fed)",
+   "texte": "Dernière décision de l'année, avec les nouvelles prévisions économiques de la Fed.",
+   "tickers": [],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "type": "resultats",
+   "titre": "Broadcom",
+   "texte": "Puces sur mesure pour l'IA.",
+   "tickers": [
+    "AVGO"
+   ],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "type": "resultats",
+   "titre": "Costco",
+   "texte": "Ventes et abonnements.",
+   "tickers": [
+    "COST"
+   ],
+   "etfs": [
+    "nasdaq"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "resultats",
+   "titre": "Micron",
+   "texte": "Puces mémoire : le marché vérifiera si la pénurie annoncée se confirme.",
+   "tickers": [
+    "MU"
+   ],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "banque",
+   "titre": "Banque centrale européenne (BCE)",
+   "texte": "Dernière décision de l'année pour la zone euro.",
+   "tickers": [],
+   "etfs": [
+    "europe",
+    "global"
+   ]
+  }
+ ],
+ "recap": {
+  "semaine": "du 30 novembre au 4 décembre 2026",
+  "du": "2026-11-30",
+  "au": "2026-12-04",
+  "etfs": {
+   "global": 1.85,
+   "nasdaq": 2.17,
+   "europe": 1.87
+  },
+  "lignes": [
+   "Une semaine en hausse malgré un vendredi difficile : Nasdaq 100 +2,2 %, Monde +1,9 %, Europe +1,9 % (cours LS en euros, clôture du vendredi au vendredi, chiffres du jour provisoires).",
+   "Lundi et mardi, les puces repartent (AMD, Micron, Broadcom) et Alphabet bondit ; l'inflation de la zone euro ralentit à 3,7 %.",
+   "Mercredi, Berkshire Hathaway annonce la mort de Warren Buffett ; les puces rechutent pendant que l'Europe progresse.",
+   "Jeudi, la cybersécurité s'envole après un appel de la NSA à renforcer le chiffrement ; Jensen Huang est auditionné au Sénat.",
+   "Vendredi, les valeurs de l'IA chutent après un article sur les revenus d'OpenAI, et l'emploi américain recule. À suivre : la Fed le 9/12, Broadcom le 9/12 et la BCE le 17/12."
+  ],
+  "source": "Reuters, Yahoo Finance, AP, Semafor, LS Exchange"
+ },
+ "indices": [
+  {
+   "id": "cac",
+   "nom": "CAC 40",
+   "etf": "Amundi CAC 40 (FR0007052782)",
+   "lsId": 288775,
+   "note": "ETF CAC 40 coté en euros sur LS Exchange (dividendes distribués, donc légèrement désavantagé)."
+  },
+  {
+   "id": "sp500",
+   "nom": "S&P 500",
+   "etf": "Amundi PEA S&P 500 (FR0011871128)",
+   "lsId": 1371891,
+   "note": "ETF S&P 500 éligible PEA, coté en euros sur LS Exchange (inclut l'effet euro/dollar)."
+  }
+ ],
+ "enCours": "Mise à jour à 18h32 : Wall Street est encore ouvert (jusqu'à 22h) et LS Exchange cote jusqu'à 23h, les chiffres peuvent encore bouger."
+}
