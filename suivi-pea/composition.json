@@ -117,75 +117,75 @@
  "fiches": {
   "NVDA": {
    "d": "Conçoit les puces graphiques (GPU) qui font tourner l'intelligence artificielle dans les centres de données.",
-   "an": 2.72
+   "an": -22.71
   },
   "AAPL": {
    "d": "Fabrique l'iPhone, le Mac et l'Apple Watch, et vend des services (App Store, iCloud, Apple Music).",
-   "an": 25.87
+   "an": 21.72
   },
   "MSFT": {
    "d": "Windows, Office, et surtout Azure, son cloud, partenaire d'OpenAI dans l'IA.",
-   "an": 1.32
+   "an": -5.8
   },
   "AMZN": {
    "d": "Commerce en ligne et AWS, le premier fournisseur de cloud au monde.",
-   "an": 16.52
+   "an": 9.53
   },
   "GOOGL": {
    "d": "Maison mère de Google (recherche, publicité), YouTube et Google Cloud.",
-   "an": 0.41
+   "an": -10.71
   },
   "GOOG": {
    "d": "Maison mère de Google (recherche, publicité), YouTube et Google Cloud. Seconde classe d'actions.",
-   "an": -0.29
+   "an": -11.35
   },
   "META": {
    "d": "Facebook, Instagram et WhatsApp ; vit de la publicité et investit massivement dans l'IA.",
-   "an": -5.76
+   "an": -2.17
   },
   "AVGO": {
    "d": "Broadcom : puces pour les réseaux et l'IA sur mesure, plus des logiciels d'entreprise.",
-   "an": -10.86
+   "an": -16.67
   },
   "MU": {
    "d": "Micron : mémoires (DRAM, HBM) indispensables aux serveurs d'IA.",
-   "an": 290.39
+   "an": 210.51
   },
   "TSLA": {
    "d": "Voitures électriques, batteries de stockage et projets de conduite autonome.",
-   "an": -10.04
+   "an": -8.08
   },
   "AMD": {
    "d": "Processeurs pour PC et serveurs, et puces d'IA concurrentes de Nvidia.",
-   "an": 90.4
+   "an": 107.33
   },
   "LLY": {
    "d": "Eli Lilly : laboratoire pharmaceutique, leader des traitements contre le diabète et l'obésité.",
-   "an": 62.63
+   "an": 37.78
   },
   "JPM": {
    "d": "JPMorgan Chase : la plus grande banque américaine.",
-   "an": 9.79
+   "an": 1.83
   },
   "BRK.B": {
    "d": "Berkshire Hathaway : le conglomérat de Warren Buffett (assurance, rail, énergie, participations).",
-   "an": 15.54
+   "an": 15.56
   },
   "XOM": {
    "d": "ExxonMobil : pétrole et gaz, de l'extraction à la raffinerie.",
-   "an": 60.8
+   "an": 40.17
   },
   "JNJ": {
    "d": "Johnson & Johnson : médicaments et dispositifs médicaux.",
-   "an": 37.83
+   "an": 30.66
   },
   "TSM": {
    "d": "TSMC : fabrique les puces les plus avancées du monde pour Apple, Nvidia et AMD.",
-   "an": 33.12
+   "an": 21.97
   },
   "ASML": {
    "d": "Seul fabricant au monde des machines de lithographie EUV nécessaires aux puces de pointe.",
-   "an": 53.6
+   "an": 28.19
   },
   "SPCX": {
    "d": "SpaceX : lanceurs spatiaux et internet par satellite Starlink, cotée depuis peu.",
@@ -193,155 +193,159 @@
   },
   "INTC": {
    "d": "Intel : processeurs pour PC et serveurs, et usines de fabrication de puces.",
-   "an": 56.64
+   "an": 32.36
   },
   "WMT": {
    "d": "Walmart : le plus grand distributeur au monde (supermarchés, e-commerce).",
-   "an": 25.21
+   "an": 9.7
   },
   "PLTR": {
    "d": "Palantir : logiciels d'analyse de données et d'IA pour les gouvernements et les entreprises.",
-   "an": -8.22
+   "an": 1.05
   },
   "CSCO": {
    "d": "Cisco : équipements réseau et cybersécurité pour les entreprises.",
-   "an": 46.52
+   "an": 40.79
   },
   "COST": {
    "d": "Costco : grandes surfaces vendues sur abonnement.",
-   "an": 13.12
+   "an": 19.82
   },
   "AMAT": {
    "d": "Applied Materials : machines utilisées pour fabriquer les puces.",
-   "an": 67.41
+   "an": 19.72
   },
   "LRCX": {
    "d": "Lam Research : équipements de gravure et de dépôt pour l'industrie des puces.",
-   "an": 48.35
+   "an": 23.01
   },
   "PANW": {
    "d": "Palo Alto Networks : cybersécurité (pare-feu, protection du cloud).",
-   "an": 64.94
+   "an": 140.98
   },
   "NFLX": {
    "d": "Netflix : streaming vidéo par abonnement, avec une offre financée par la publicité.",
-   "an": -42.1
+   "an": -44.23
   },
   "CRWD": {
    "d": "CrowdStrike : protection des ordinateurs et serveurs contre les cyberattaques.",
-   "an": 83.02
+   "an": 103.99
   },
   "TXN": {
    "d": "Texas Instruments : puces analogiques pour l'industrie et l'automobile.",
-   "an": 91.38
+   "an": 54.54
   },
   "KLAC": {
    "d": "KLA : machines d'inspection et de contrôle qualité des puces.",
-   "an": 31.14
+   "an": 20.2
   },
   "MRVL": {
    "d": "Marvell : puces pour centres de données et réseaux.",
-   "an": 91.33
+   "an": 51.61
   },
   "SMSN": {
    "d": "Samsung Electronics : smartphones, écrans et premier fabricant mondial de mémoires.",
-   "an": 113.02
+   "an": 80.67
   },
   "SKH": {
    "d": "SK hynix : mémoires, notamment la HBM utilisée par les puces d'IA de Nvidia.",
-   "an": 163.33
+   "an": 125.74
   },
   "HSBA": {
    "d": "HSBC : grande banque britannique très présente en Asie.",
-   "an": 31.03
+   "an": 18.76
   },
   "ROG": {
    "d": "Roche : laboratoire suisse, médicaments contre le cancer et diagnostics.",
-   "an": 53.42
+   "an": 30.75
   },
   "SHEL": {
    "d": "Shell : pétrole, gaz et énergies, groupe britannique.",
-   "an": 37.7
+   "an": 38.53
   },
   "NOVN": {
    "d": "Novartis : laboratoire pharmaceutique suisse.",
-   "an": 32.49
+   "an": 24.71
   },
   "AZN": {
    "d": "AstraZeneca : laboratoire britannique, fort dans le cancer.",
-   "an": 11.15
+   "an": 6.38
   },
   "NESN": {
    "d": "Nestlé : premier groupe alimentaire mondial (Nescafé, KitKat, Purina).",
-   "an": 10.24
+   "an": 11.77
   },
   "SIE": {
    "d": "Siemens : automatisation industrielle, infrastructures et logiciels.",
-   "an": 10.1
+   "an": 17.07
   },
   "SAP": {
    "d": "SAP : logiciels de gestion pour les entreprises, premier éditeur européen.",
-   "an": -19.28
+   "an": -7.48
   },
   "SAN": {
    "d": "Santander : grande banque espagnole présente en Europe et en Amérique latine.",
-   "an": 18.15
+   "an": 12.73
   },
   "SU": {
    "d": "Schneider Electric : gestion de l'énergie et automatisation, très lié aux centres de données.",
-   "an": -2.11
+   "an": 0.78
   },
   "ALV": {
    "d": "Allianz : assureur allemand, l'un des plus grands au monde.",
-   "an": 26.48
+   "an": 28.01
   },
   "TTE": {
    "d": "TotalEnergies : pétrole, gaz et électricité, groupe français.",
-   "an": 55.27
+   "an": 41.22
   },
   "RR": {
    "d": "Rolls-Royce : moteurs d'avions et systèmes d'énergie.",
-   "an": 9.36
+   "an": 26.88
   },
   "BBVA": {
    "d": "BBVA : banque espagnole, forte au Mexique.",
-   "an": 23.77
+   "an": 16.5
   },
   "UBSG": {
    "d": "UBS : première banque suisse, spécialiste de la gestion de fortune.",
-   "an": 29.74
+   "an": 15.84
   },
   "IBE": {
    "d": "Iberdrola : électricité, leader des énergies renouvelables.",
-   "an": 26.62
+   "an": 33.5
   },
   "SAF": {
    "d": "Safran : moteurs d'avions (CFM avec GE) et équipements aéronautiques.",
-   "an": -7.99
+   "an": 5.22
   },
   "V": {
    "d": "Gère le premier réseau mondial de paiement par carte : Visa touche une petite commission sur chaque transaction.",
-   "an": 25.06
+   "an": 30.75
   },
   "AMGN": {
    "d": "Grand laboratoire américain de biotechnologie : médicaments contre le cholestérol, l'ostéoporose, les cancers, et un traitement de l'obésité en développement.",
-   "an": 56.35
+   "an": 44.66
   },
   "LIN": {
    "d": "Numéro un mondial des gaz industriels (oxygène, azote, hydrogène) livrés aux usines, hôpitaux et fabricants de puces.",
-   "an": 24.39
+   "an": 29.27
   },
   "ABBN": {
    "d": "Groupe suisse d'électrotechnique et d'automatisation : réseaux électriques, robots industriels, bornes de recharge.",
-   "an": 19.58
+   "an": 19.46
   },
   "ULVR": {
    "d": "Géant britannique des produits du quotidien : Dove, Axe, Knorr, Hellmann's, glaces Magnum et Ben & Jerry's.",
-   "an": -5.07
+   "an": 3.41
   },
   "BP": {
    "d": "Major pétrolière britannique : extraction de pétrole et de gaz, raffinage et stations-service, avec une activité croissante dans l'électricité et la recharge.",
-   "an": 35.66
+   "an": 26.16
+  },
+  "NOVO.B": {
+   "d": "Laboratoire danois spécialiste du diabète et de l'obésité : insuline, Ozempic et Wegovy.",
+   "an": -5.79
   }
  },
  "fiches_source": "Variation sur 1 an : StockAnalysis, au 9 octobre 2026, en monnaie locale.",
