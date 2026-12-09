@@ -2,7 +2,7 @@
  "date": "2026-12-08",
  "label": "mardi 8 décembre 2026",
  "updatedAt": "2026-12-08T17:33:08Z",
- "resume": "Séance d'attente avant la Fed : le logiciel et la cybersécurité rebondissent à Wall Street, l'Europe recule légèrement. Nasdaq 100 +0,5 % en euros, Monde +0,1 %, Europe −0,5 %.",
+ "resume": "Séance d'attente avant la Fed : le logiciel et la cybersécurité rebondissent à Wall Street, l'Europe recule légèrement. Nasdaq 100 +0,9 % en euros, Monde +0,3 %, Europe −0,1 %.",
  "etfs": [
   {
    "id": "global",
@@ -10,7 +10,7 @@
    "name": "PEA Global (MSCI ACWI)",
    "proxy": "ACWI",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF ACWI (même indice, coté en dollars).",
-   "day": 0.05,
+   "day": 0.29,
    "holdingsDate": "2026-12-04",
    "total": "≈ 2 500 entreprises",
    "holdings": [
@@ -180,9 +180,9 @@
     "ticker": "GPEA",
     "lsId": 4996087,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 4.99625,
+    "close": 5.00825,
     "prev": 4.99375,
-    "day": 0.05,
+    "day": 0.29,
     "date": "2026-12-08"
    }
   },
@@ -192,7 +192,7 @@
    "name": "PEA Nasdaq 100",
    "proxy": "QQQ",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF QQQ (même indice, coté en dollars).",
-   "day": 0.53,
+   "day": 0.86,
    "holdingsDate": "2026-12-04",
    "total": "100 entreprises",
    "holdings": [
@@ -402,9 +402,9 @@
     "ticker": "PUST",
     "lsId": 1371888,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 98.07,
+    "close": 98.39,
     "prev": 97.555,
-    "day": 0.53,
+    "day": 0.86,
     "date": "2026-12-08"
    }
   },
@@ -414,7 +414,7 @@
    "name": "PEA MSCI Europe",
    "proxy": "IEUR",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF IEUR (actions européennes, coté en dollars).",
-   "day": -0.51,
+   "day": -0.14,
    "holdingsDate": "2026-12-04",
    "total": "≈ 400 entreprises",
    "holdings": [
@@ -568,9 +568,9 @@
     "ticker": "PCEU",
     "lsId": 1371936,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 40.575,
+    "close": 40.7275,
     "prev": 40.785,
-    "day": -0.51,
+    "day": -0.14,
     "date": "2026-12-08"
    }
   }
@@ -753,6 +753,5 @@
    "lsId": 1371891,
    "note": "ETF S&P 500 éligible PEA, coté en euros sur LS Exchange (inclut l'effet euro/dollar)."
   }
- ],
- "enCours": "Mise à jour à 18h33 : Wall Street est encore ouvert (jusqu'à 22h) et LS Exchange cote jusqu'à 23h, les chiffres peuvent encore bouger."
+ ]
 }
