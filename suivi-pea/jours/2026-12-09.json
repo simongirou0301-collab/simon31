@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "label": "mercredi 9 décembre 2026",
  "updatedAt": "2026-12-09T17:33:57Z",
- "resume": "Séance d'attente avant la décision de la Fed ce soir : les puces se reprennent (Micron +9,9 %, Nvidia +2,2 %) mais Microsoft recule de 4 %. Nasdaq 100 +0,3 % en euros, Monde +0,1 %, Europe −0,1 %.",
+ "resume": "Séance d'attente avant la décision de la Fed ce soir : les puces se reprennent (Micron +9,9 %, Nvidia +2,2 %) mais Microsoft recule de 4 %. Nasdaq 100 +0,9 % en euros, Monde +0,3 %, Europe −0,1 %.",
  "etfs": [
   {
    "id": "global",
@@ -10,7 +10,7 @@
    "name": "PEA Global (MSCI ACWI)",
    "proxy": "ACWI",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF ACWI (même indice, coté en dollars).",
-   "day": 0.05,
+   "day": 0.35,
    "holdingsDate": "2026-12-04",
    "total": "≈ 2 500 entreprises",
    "holdings": [
@@ -180,9 +180,9 @@
     "ticker": "GPEA",
     "lsId": 4996087,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 5.011,
+    "close": 5.026,
     "prev": 5.00825,
-    "day": 0.05,
+    "day": 0.35,
     "date": "2026-12-09"
    }
   },
@@ -192,7 +192,7 @@
    "name": "PEA Nasdaq 100",
    "proxy": "QQQ",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF QQQ (même indice, coté en dollars).",
-   "day": 0.34,
+   "day": 0.86,
    "holdingsDate": "2026-12-04",
    "total": "100 entreprises",
    "holdings": [
@@ -402,9 +402,9 @@
     "ticker": "PUST",
     "lsId": 1371888,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 98.725,
+    "close": 99.235,
     "prev": 98.39,
-    "day": 0.34,
+    "day": 0.86,
     "date": "2026-12-09"
    }
   },
@@ -752,6 +752,5 @@
    "lsId": 1371891,
    "note": "ETF S&P 500 éligible PEA, coté en euros sur LS Exchange (inclut l'effet euro/dollar)."
   }
- ],
- "enCours": "Mise à jour à 18h33 : Wall Street est encore ouvert (jusqu'à 22h) et LS Exchange cote jusqu'à 23h, les chiffres peuvent encore bouger."
+ ]
 }
