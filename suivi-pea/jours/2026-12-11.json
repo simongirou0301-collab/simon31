@@ -2,7 +2,7 @@
  "date": "2026-12-11",
  "label": "vendredi 11 décembre 2026",
  "updatedAt": "2026-12-11T17:32:18Z",
- "resume": "Les puces et la tech américaine se reprennent après la chute de jeudi (Broadcom +6,9 %, Micron +6,6 %, Meta +5,3 %), tandis que l'effondrement du pétrole pèse sur l'énergie européenne. Nasdaq 100 +1,6 % en euros, Monde +0,7 %, Europe −0,2 %.",
+ "resume": "Les puces et la tech américaine se reprennent après la chute de jeudi (Broadcom +6,9 %, Micron +6,6 %, Meta +5,3 %), tandis que l'effondrement du pétrole pèse sur l'énergie européenne. Nasdaq 100 +1,4 % en euros, Monde +0,5 %, Europe −0,3 %.",
  "etfs": [
   {
    "id": "global",
@@ -10,7 +10,7 @@
    "name": "PEA Global (MSCI ACWI)",
    "proxy": "ACWI",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF ACWI (même indice, coté en dollars).",
-   "day": 0.67,
+   "day": 0.45,
    "holdingsDate": "2026-12-04",
    "total": "≈ 2 500 entreprises",
    "holdings": [
@@ -180,9 +180,9 @@
     "ticker": "GPEA",
     "lsId": 4996087,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 4.9355,
+    "close": 4.9245,
     "prev": 4.9025,
-    "day": 0.67,
+    "day": 0.45,
     "date": "2026-12-11"
    }
   },
@@ -192,7 +192,7 @@
    "name": "PEA Nasdaq 100",
    "proxy": "QQQ",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF QQQ (même indice, coté en dollars).",
-   "day": 1.61,
+   "day": 1.37,
    "holdingsDate": "2026-12-04",
    "total": "100 entreprises",
    "holdings": [
@@ -402,9 +402,9 @@
     "ticker": "PUST",
     "lsId": 1371888,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 98.175,
+    "close": 97.935,
     "prev": 96.615,
-    "day": 1.61,
+    "day": 1.37,
     "date": "2026-12-11"
    }
   },
@@ -414,7 +414,7 @@
    "name": "PEA MSCI Europe",
    "proxy": "IEUR",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF IEUR (actions européennes, coté en dollars).",
-   "day": -0.21,
+   "day": -0.26,
    "holdingsDate": "2026-12-04",
    "total": "≈ 400 entreprises",
    "holdings": [
@@ -568,9 +568,9 @@
     "ticker": "PCEU",
     "lsId": 1371936,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 39.815,
+    "close": 39.795,
     "prev": 39.9,
-    "day": -0.21,
+    "day": -0.26,
     "date": "2026-12-11"
    }
   }
@@ -689,12 +689,12 @@
   "du": "2026-12-07",
   "au": "2026-12-11",
   "etfs": {
-   "global": -2.24,
-   "nasdaq": -1.45,
-   "europe": -2.1
+   "global": -2.46,
+   "nasdaq": -1.69,
+   "europe": -2.15
   },
   "lignes": [
-   "Une semaine en baisse, marquée par la Fed : Nasdaq 100 −1,4 %, Monde −2,2 %, Europe −2,1 % (cours LS en euros, clôture du vendredi à clôture du vendredi).",
+   "Une semaine en baisse, marquée par la Fed : Nasdaq 100 −1,7 %, Monde −2,5 %, Europe −2,1 % (cours LS en euros, clôture du vendredi à clôture du vendredi).",
    "Lundi, Tesla chute de plus de 10 % après la fin des discussions de fusion avec SpaceX ; mardi, le logiciel et la cybersécurité rebondissent.",
    "Mercredi, la Fed relève ses taux d'un quart de point, à 4,00-4,25 %, et annonce au moins deux nouvelles hausses en 2027 ; Broadcom publie des résultats au-dessus des attentes.",
    "Jeudi, l'inflation américaine à 3,7 % et les doutes sur le financement de l'IA font plonger Wall Street d'environ 3 % ; Nvidia recule après son rapport trimestriel.",
@@ -717,6 +717,5 @@
    "lsId": 1371891,
    "note": "ETF S&P 500 éligible PEA, coté en euros sur LS Exchange (inclut l'effet euro/dollar)."
   }
- ],
- "enCours": "Mise à jour à 18h32 : Wall Street est encore ouvert (jusqu'à 22h) et LS Exchange cote jusqu'à 23h, les chiffres peuvent encore bouger."
+ ]
 }
