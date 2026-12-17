@@ -2,7 +2,7 @@
  "date": "2026-12-16",
  "label": "mercredi 16 décembre 2026",
  "updatedAt": "2026-12-16T17:33:04Z",
- "resume": "Les puces rebondissent fortement à Wall Street (Lam Research +6,4 %, Micron +5,3 %, AMD +5,2 %), portées par un contrat Micron-Apple et des propos de Donald Trump sur les exportations de puces vers la Chine. Les Bourses européennes reculent après des indicateurs d'activité décevants. Nasdaq 100 +1,8 % en euros, Monde +1,2 %, Europe +0,3 %.",
+ "resume": "Les puces rebondissent fortement à Wall Street (Lam Research +6,4 %, Micron +5,3 %, AMD +5,2 %), portées par un contrat Micron-Apple et des propos de Donald Trump sur les exportations de puces vers la Chine. Les Bourses européennes reculent après des indicateurs d'activité décevants. Nasdaq 100 +3,0 % en euros, Monde +1,9 %, Europe +0,7 %.",
  "etfs": [
   {
    "id": "global",
@@ -10,7 +10,7 @@
    "name": "PEA Global (MSCI ACWI)",
    "proxy": "ACWI",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF ACWI (même indice, coté en dollars).",
-   "day": 1.22,
+   "day": 1.9,
    "holdingsDate": "2026-12-11",
    "total": "≈ 2 500 entreprises",
    "holdings": [
@@ -180,9 +180,9 @@
     "ticker": "GPEA",
     "lsId": 4996087,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 4.8685,
+    "close": 4.90125,
     "prev": 4.81,
-    "day": 1.22,
+    "day": 1.9,
     "date": "2026-12-16"
    }
   },
@@ -192,7 +192,7 @@
    "name": "PEA Nasdaq 100",
    "proxy": "QQQ",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF QQQ (même indice, coté en dollars).",
-   "day": 1.84,
+   "day": 2.95,
    "holdingsDate": "2026-12-11",
    "total": "100 entreprises",
    "holdings": [
@@ -402,9 +402,9 @@
     "ticker": "PUST",
     "lsId": 1371888,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 97.775,
+    "close": 98.845,
     "prev": 96.01,
-    "day": 1.84,
+    "day": 2.95,
     "date": "2026-12-16"
    }
   },
@@ -414,7 +414,7 @@
    "name": "PEA MSCI Europe",
    "proxy": "IEUR",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF IEUR (actions européennes, coté en dollars).",
-   "day": 0.28,
+   "day": 0.67,
    "holdingsDate": "2026-12-11",
    "total": "≈ 400 entreprises",
    "holdings": [
@@ -568,9 +568,9 @@
     "ticker": "PCEU",
     "lsId": 1371936,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 39.16,
+    "close": 39.315,
     "prev": 39.0525,
-    "day": 0.28,
+    "day": 0.67,
     "date": "2026-12-16"
    }
   }
@@ -819,6 +819,5 @@
    "lsId": 1371891,
    "note": "ETF S&P 500 éligible PEA, coté en euros sur LS Exchange (inclut l'effet euro/dollar)."
   }
- ],
- "enCours": "Mise à jour à 18h33 : Wall Street est encore ouvert (jusqu'à 22h) et LS Exchange cote jusqu'à 23h, les chiffres peuvent encore bouger."
+ ]
 }
