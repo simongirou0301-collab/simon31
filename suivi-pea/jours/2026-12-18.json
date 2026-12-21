@@ -2,7 +2,7 @@
  "date": "2026-12-18",
  "label": "vendredi 18 décembre 2026",
  "updatedAt": "2026-12-18T17:33:11Z",
- "resume": "Micron recule de 7,7 % malgré des résultats record, mais Wall Street poursuit sa hausse, portée par le logiciel et la cybersécurité (CrowdStrike +6,9 %, Palo Alto +5,6 %). En Europe, tous les secteurs montent (Stoxx 600 +1,2 %) au lendemain de la hausse de taux de la BCE, et la Banque du Japon relève à son tour ses taux. Nasdaq 100 +2,4 % en euros, Monde +1,7 %, Europe +1,0 %.",
+ "resume": "Micron recule de 7,7 % malgré des résultats record, mais Wall Street poursuit sa hausse, portée par le logiciel et la cybersécurité (CrowdStrike +6,9 %, Palo Alto +5,6 %). En Europe, tous les secteurs montent (Stoxx 600 +1,2 %) au lendemain de la hausse de taux de la BCE, et la Banque du Japon relève à son tour ses taux. Nasdaq 100 +2,7 % en euros, Monde +1,5 %, Europe +0,9 %.",
  "etfs": [
   {
    "id": "global",
@@ -10,7 +10,7 @@
    "name": "PEA Global (MSCI ACWI)",
    "proxy": "ACWI",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF ACWI (même indice, coté en dollars).",
-   "day": 1.7,
+   "day": 1.51,
    "holdingsDate": "2026-12-11",
    "total": "≈ 2 500 entreprises",
    "holdings": [
@@ -180,9 +180,9 @@
     "ticker": "GPEA",
     "lsId": 4996087,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 5.0895,
+    "close": 5.08,
     "prev": 5.0045,
-    "day": 1.7,
+    "day": 1.51,
     "date": "2026-12-18"
    }
   },
@@ -192,7 +192,7 @@
    "name": "PEA Nasdaq 100",
    "proxy": "QQQ",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF QQQ (même indice, coté en dollars).",
-   "day": 2.44,
+   "day": 2.7,
    "holdingsDate": "2026-12-11",
    "total": "100 entreprises",
    "holdings": [
@@ -402,9 +402,9 @@
     "ticker": "PUST",
     "lsId": 1371888,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 104.43,
+    "close": 104.69,
     "prev": 101.94,
-    "day": 2.44,
+    "day": 2.7,
     "date": "2026-12-18"
    }
   },
@@ -414,7 +414,7 @@
    "name": "PEA MSCI Europe",
    "proxy": "IEUR",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF IEUR (actions européennes, coté en dollars).",
-   "day": 1.02,
+   "day": 0.94,
    "holdingsDate": "2026-12-11",
    "total": "≈ 400 entreprises",
    "holdings": [
@@ -568,9 +568,9 @@
     "ticker": "PCEU",
     "lsId": 1371936,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 39.94,
+    "close": 39.905,
     "prev": 39.535,
-    "day": 1.02,
+    "day": 0.94,
     "date": "2026-12-18"
    }
   }
@@ -768,12 +768,12 @@
   "du": "2026-12-14",
   "au": "2026-12-18",
   "etfs": {
-   "global": 3.35,
-   "nasdaq": 6.63,
-   "europe": 0.36
+   "global": 3.16,
+   "nasdaq": 6.9,
+   "europe": 0.28
   },
   "lignes": [
-   "Une semaine de rebond portée par les puces : Nasdaq 100 +6,6 %, Monde +3,4 %, Europe +0,4 % (cours LS en euros, clôture du vendredi à clôture du vendredi).",
+   "Une semaine de rebond portée par les puces : Nasdaq 100 +6,9 %, Monde +3,2 %, Europe +0,3 % (cours LS en euros, clôture du vendredi à clôture du vendredi).",
    "Lundi et mardi, les doutes sur les dépenses d'IA et la crainte de nouvelles hausses de taux pèsent ; mardi, l'Europe recule nettement, banques en tête, et Nvidia suspend des livraisons vers la Chine.",
    "Mercredi, les puces rebondissent grâce au contrat entre Micron et Apple et aux propos de Donald Trump sur les exportations de puces vers la Chine.",
    "Jeudi, Nvidia s'envole de 10 % ; la BCE relève son taux de dépôt à 2,75 % tandis que la Banque d'Angleterre laisse le sien inchangé, et l'Europe met fin à cinq séances de baisse.",
@@ -796,6 +796,5 @@
    "lsId": 1371891,
    "note": "ETF S&P 500 éligible PEA, coté en euros sur LS Exchange (inclut l'effet euro/dollar)."
   }
- ],
- "enCours": "Mise à jour à 18h33 : Wall Street est encore ouvert (jusqu'à 22h) et LS Exchange cote jusqu'à 23h, les chiffres peuvent encore bouger."
+ ]
 }
