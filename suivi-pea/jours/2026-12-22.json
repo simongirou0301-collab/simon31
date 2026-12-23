@@ -2,7 +2,7 @@
  "date": "2026-12-22",
  "label": "mardi 22 décembre 2026",
  "updatedAt": "2026-12-22T17:32:47Z",
- "resume": "Les puces plongent après l'adoption à l'unanimité par la Chambre américaine d'une loi qui durcit les exportations de puces et de machines vers la Chine (Lam Research −8,0 %, Applied Materials −7,6 %, AMD −7,5 %, Nvidia −5,0 %, ASML −3,2 %). L'Europe progresse pour la quatrième séance d'affilée grâce aux banques, à l'automobile et à l'énergie. Nasdaq 100 −2,0 % en euros, Monde −0,8 %, Europe +0,2 %.",
+ "resume": "Les puces plongent après l'adoption à l'unanimité par la Chambre américaine d'une loi qui durcit les exportations de puces et de machines vers la Chine (Lam Research −8,0 %, Applied Materials −7,6 %, AMD −7,5 %, Nvidia −5,0 %, ASML −3,2 %). L'Europe progresse pour la quatrième séance d'affilée grâce aux banques, à l'automobile et à l'énergie. Nasdaq 100 −1,1 % en euros, Monde −0,2 %, Europe +0,6 %.",
  "etfs": [
   {
    "id": "global",
@@ -10,7 +10,7 @@
    "name": "PEA Global (MSCI ACWI)",
    "proxy": "ACWI",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF ACWI (même indice, coté en dollars).",
-   "day": -0.75,
+   "day": -0.22,
    "holdingsDate": "2026-12-18",
    "total": "≈ 2 500 entreprises",
    "holdings": [
@@ -180,9 +180,9 @@
     "ticker": "GPEA",
     "lsId": 4996087,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 5.066,
+    "close": 5.0935,
     "prev": 5.1045,
-    "day": -0.75,
+    "day": -0.22,
     "date": "2026-12-22"
    }
   },
@@ -192,7 +192,7 @@
    "name": "PEA Nasdaq 100",
    "proxy": "QQQ",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF QQQ (même indice, coté en dollars).",
-   "day": -2.05,
+   "day": -1.15,
    "holdingsDate": "2026-12-18",
    "total": "100 entreprises",
    "holdings": [
@@ -402,9 +402,9 @@
     "ticker": "PUST",
     "lsId": 1371888,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 102.46,
+    "close": 103.4,
     "prev": 104.6,
-    "day": -2.05,
+    "day": -1.15,
     "date": "2026-12-22"
    }
   },
@@ -414,7 +414,7 @@
    "name": "PEA MSCI Europe",
    "proxy": "IEUR",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF IEUR (actions européennes, coté en dollars).",
-   "day": 0.24,
+   "day": 0.55,
    "holdingsDate": "2026-12-18",
    "total": "≈ 400 entreprises",
    "holdings": [
@@ -568,9 +568,9 @@
     "ticker": "PCEU",
     "lsId": 1371936,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 40.335,
+    "close": 40.46,
     "prev": 40.24,
-    "day": 0.24,
+    "day": 0.55,
     "date": "2026-12-22"
    }
   }
@@ -913,6 +913,5 @@
    "lsId": 1371891,
    "note": "ETF S&P 500 éligible PEA, coté en euros sur LS Exchange (inclut l'effet euro/dollar)."
   }
- ],
- "enCours": "Mise à jour à 18h32 : Wall Street est encore ouvert (jusqu'à 22h) et LS Exchange cote jusqu'à 23h, les chiffres peuvent encore bouger."
+ ]
 }

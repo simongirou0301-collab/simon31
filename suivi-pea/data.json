@@ -1,8 +1,8 @@
 {
- "date": "2026-12-22",
- "label": "mardi 22 décembre 2026",
- "updatedAt": "2026-12-22T17:32:47Z",
- "resume": "Les puces plongent après l'adoption à l'unanimité par la Chambre américaine d'une loi qui durcit les exportations de puces et de machines vers la Chine (Lam Research −8,0 %, Applied Materials −7,6 %, AMD −7,5 %, Nvidia −5,0 %, ASML −3,2 %). L'Europe progresse pour la quatrième séance d'affilée grâce aux banques, à l'automobile et à l'énergie. Nasdaq 100 −2,0 % en euros, Monde −0,8 %, Europe +0,2 %.",
+ "date": "2026-12-23",
+ "label": "mercredi 23 décembre 2026",
+ "updatedAt": "2026-12-23T17:33:04Z",
+ "resume": "L'inflation américaine ressort un peu au-dessus des attentes (3,8 % sur un an selon l'indice PCE), ce qui conforte une hausse de taux de la Fed en janvier, tandis que les puces se stabilisent faute de signature de Donald Trump sur la loi d'exportation. L'Europe signe sa cinquième hausse d'affilée (CAC 40 +1,1 %), aidée par la baisse du pétrole. Nasdaq 100 +0,6 % en euros, Monde +0,4 %, Europe +0,7 %.",
  "etfs": [
   {
    "id": "global",
@@ -10,12 +10,8 @@
    "name": "PEA Global (MSCI ACWI)",
    "proxy": "ACWI",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF ACWI (même indice, coté en dollars).",
-   "day": -0.75,
+   "day": 0.43,
    "history": [
-    [
-     "2026-11-10",
-     155.62
-    ],
     [
      "2026-11-11",
      157.43
@@ -130,7 +126,11 @@
     ],
     [
      "2026-12-22",
-     148.9
+     149.57
+    ],
+    [
+     "2026-12-23",
+     149.99
     ]
    ],
    "holdingsDate": "2026-12-18",
@@ -140,7 +140,7 @@
      "s": "AAPL",
      "n": "Apple",
      "w": 5.11,
-     "c": -0.23,
+     "c": 0.07,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -148,7 +148,7 @@
      "s": "NVDA",
      "n": "Nvidia",
      "w": 3.36,
-     "c": -4.97,
+     "c": 1.09,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -156,7 +156,7 @@
      "s": "MSFT",
      "n": "Microsoft",
      "w": 3.31,
-     "c": -0.63,
+     "c": -0.29,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -164,7 +164,7 @@
      "s": "AMZN",
      "n": "Amazon",
      "w": 2.67,
-     "c": 0.27,
+     "c": -0.57,
      "sec": "Commerce",
      "pays": "États-Unis"
     },
@@ -172,7 +172,7 @@
      "s": "AVGO",
      "n": "Broadcom",
      "w": 1.84,
-     "c": -4.05,
+     "c": 1.62,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -180,7 +180,7 @@
      "s": "GOOGL",
      "n": "Alphabet A",
      "w": 1.72,
-     "c": -1.1,
+     "c": -0.57,
      "sec": "Communication",
      "pays": "États-Unis"
     },
@@ -196,7 +196,7 @@
      "s": "META",
      "n": "Meta",
      "w": 1.63,
-     "c": 1.18,
+     "c": -0.24,
      "sec": "Communication",
      "pays": "États-Unis"
     },
@@ -204,7 +204,7 @@
      "s": "GOOG",
      "n": "Alphabet C",
      "w": 1.36,
-     "c": -0.95,
+     "c": -0.6,
      "sec": "Communication",
      "pays": "États-Unis"
     },
@@ -212,7 +212,7 @@
      "s": "TSLA",
      "n": "Tesla",
      "w": 1.17,
-     "c": -0.77,
+     "c": -0.09,
      "sec": "Auto",
      "pays": "États-Unis"
     },
@@ -220,7 +220,7 @@
      "s": "LLY",
      "n": "Eli Lilly",
      "w": 1.09,
-     "c": 0.56,
+     "c": 0.49,
      "sec": "Santé",
      "pays": "États-Unis"
     },
@@ -228,7 +228,7 @@
      "s": "MU",
      "n": "Micron",
      "w": 0.95,
-     "c": -4.19,
+     "c": -1.22,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -236,7 +236,7 @@
      "s": "AMD",
      "n": "AMD",
      "w": 0.87,
-     "c": -7.47,
+     "c": -0.29,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -244,7 +244,7 @@
      "s": "BRK.B",
      "n": "Berkshire Hathaway",
      "w": 0.84,
-     "c": 0.78,
+     "c": 0.57,
      "sec": "Finance",
      "pays": "États-Unis"
     },
@@ -252,7 +252,7 @@
      "s": "JPM",
      "n": "JPMorgan",
      "w": 0.84,
-     "c": -0.04,
+     "c": 0.2,
      "sec": "Finance",
      "pays": "États-Unis"
     },
@@ -260,7 +260,7 @@
      "s": "V",
      "n": "Visa",
      "w": 0.75,
-     "c": 1.37,
+     "c": 0.52,
      "sec": "Finance",
      "pays": "États-Unis"
     },
@@ -268,7 +268,7 @@
      "s": "XOM",
      "n": "ExxonMobil",
      "w": 0.66,
-     "c": 1.62,
+     "c": 0.47,
      "sec": "Énergie",
      "pays": "États-Unis"
     },
@@ -276,7 +276,7 @@
      "s": "SMSN",
      "n": "Samsung",
      "w": 0.64,
-     "c": -3.61,
+     "c": 1.06,
      "sec": "Tech",
      "pays": "Corée du Sud"
     },
@@ -284,7 +284,7 @@
      "s": "JNJ",
      "n": "Johnson & Johnson",
      "w": 0.64,
-     "c": 0.5,
+     "c": 0.51,
      "sec": "Santé",
      "pays": "États-Unis"
     },
@@ -292,7 +292,7 @@
      "s": "ASML",
      "n": "ASML",
      "w": 0.57,
-     "c": -3.2,
+     "c": 0.65,
      "sec": "Tech",
      "pays": "Pays-Bas"
     }
@@ -302,15 +302,11 @@
     "ticker": "GPEA",
     "lsId": 4996087,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 5.066,
-    "prev": 5.1045,
-    "day": -0.75,
-    "date": "2026-12-22",
+    "close": 5.1155,
+    "prev": 5.0935,
+    "day": 0.43,
+    "date": "2026-12-23",
     "history": [
-     [
-      "2026-11-11",
-      5.1365
-     ],
      [
       "2026-11-12",
       5.1275
@@ -425,7 +421,11 @@
      ],
      [
       "2026-12-22",
-      5.066
+      5.0935
+     ],
+     [
+      "2026-12-23",
+      5.1155
      ]
     ]
    }
@@ -436,7 +436,7 @@
    "name": "PEA Nasdaq 100",
    "proxy": "QQQ",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF QQQ (même indice, coté en dollars).",
-   "day": -2.05,
+   "day": 0.61,
    "history": [
     [
      "2026-11-04",
@@ -569,6 +569,10 @@
     [
      "2026-12-21",
      677.99
+    ],
+    [
+     "2026-12-22",
+     669.19
     ]
    ],
    "holdingsDate": "2026-12-18",
@@ -578,7 +582,7 @@
      "s": "AAPL",
      "n": "Apple",
      "w": 8.16,
-     "c": -0.23,
+     "c": 0.07,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -586,7 +590,7 @@
      "s": "NVDA",
      "n": "Nvidia",
      "w": 5.63,
-     "c": -4.97,
+     "c": 1.09,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -594,7 +598,7 @@
      "s": "MSFT",
      "n": "Microsoft",
      "w": 5.56,
-     "c": -0.63,
+     "c": -0.29,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -602,7 +606,7 @@
      "s": "AMZN",
      "n": "Amazon",
      "w": 4.72,
-     "c": 0.27,
+     "c": -0.57,
      "sec": "Commerce",
      "pays": "États-Unis"
     },
@@ -610,7 +614,7 @@
      "s": "MU",
      "n": "Micron",
      "w": 4.16,
-     "c": -4.19,
+     "c": -1.22,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -618,7 +622,7 @@
      "s": "AMD",
      "n": "AMD",
      "w": 3.83,
-     "c": -7.47,
+     "c": -0.29,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -626,7 +630,7 @@
      "s": "META",
      "n": "Meta",
      "w": 3.51,
-     "c": 1.18,
+     "c": -0.24,
      "sec": "Communication",
      "pays": "États-Unis"
     },
@@ -634,7 +638,7 @@
      "s": "TSLA",
      "n": "Tesla",
      "w": 3.42,
-     "c": -0.77,
+     "c": -0.09,
      "sec": "Auto",
      "pays": "États-Unis"
     },
@@ -642,7 +646,7 @@
      "s": "AVGO",
      "n": "Broadcom",
      "w": 3.08,
-     "c": -4.05,
+     "c": 1.62,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -658,7 +662,7 @@
      "s": "GOOGL",
      "n": "Alphabet A",
      "w": 2.74,
-     "c": -1.1,
+     "c": -0.57,
      "sec": "Communication",
      "pays": "États-Unis"
     },
@@ -666,7 +670,7 @@
      "s": "WMT",
      "n": "Walmart",
      "w": 2.71,
-     "c": 0.46,
+     "c": 0.3,
      "sec": "Commerce",
      "pays": "États-Unis"
     },
@@ -674,7 +678,7 @@
      "s": "GOOG",
      "n": "Alphabet C",
      "w": 2.55,
-     "c": -0.95,
+     "c": -0.6,
      "sec": "Communication",
      "pays": "États-Unis"
     },
@@ -682,7 +686,7 @@
      "s": "CSCO",
      "n": "Cisco",
      "w": 2.36,
-     "c": -1.41,
+     "c": 1.14,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -690,7 +694,7 @@
      "s": "PLTR",
      "n": "Palantir",
      "w": 2.15,
-     "c": -1.44,
+     "c": 0.76,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -698,7 +702,7 @@
      "s": "COST",
      "n": "Costco",
      "w": 2.11,
-     "c": 1.19,
+     "c": 0.09,
      "sec": "Commerce",
      "pays": "États-Unis"
     },
@@ -706,7 +710,7 @@
      "s": "PANW",
      "n": "Palo Alto Networks",
      "w": 1.82,
-     "c": 0.04,
+     "c": 0.8,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -714,7 +718,7 @@
      "s": "INTC",
      "n": "Intel",
      "w": 1.41,
-     "c": -5.98,
+     "c": -1.0,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -722,7 +726,7 @@
      "s": "TXN",
      "n": "Texas Instruments",
      "w": 1.25,
-     "c": -4.06,
+     "c": -0.45,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -730,7 +734,7 @@
      "s": "CRWD",
      "n": "CrowdStrike",
      "w": 1.19,
-     "c": -1.45,
+     "c": 0.92,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -738,7 +742,7 @@
      "s": "AMAT",
      "n": "Applied Materials",
      "w": 1.19,
-     "c": -7.64,
+     "c": -1.65,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -746,7 +750,7 @@
      "s": "AMGN",
      "n": "Amgen",
      "w": 1.17,
-     "c": -0.36,
+     "c": 0.97,
      "sec": "Santé",
      "pays": "États-Unis"
     },
@@ -754,7 +758,7 @@
      "s": "NFLX",
      "n": "Netflix",
      "w": 1.17,
-     "c": -0.13,
+     "c": 2.31,
      "sec": "Communication",
      "pays": "États-Unis"
     },
@@ -762,7 +766,7 @@
      "s": "LRCX",
      "n": "Lam Research",
      "w": 1.13,
-     "c": -7.97,
+     "c": -1.77,
      "sec": "Tech",
      "pays": "États-Unis"
     },
@@ -770,7 +774,7 @@
      "s": "LIN",
      "n": "Linde",
      "w": 1.04,
-     "c": 0.35,
+     "c": 0.45,
      "sec": "Industrie",
      "pays": "Royaume-Uni"
     }
@@ -780,15 +784,11 @@
     "ticker": "PUST",
     "lsId": 1371888,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 102.46,
-    "prev": 104.6,
-    "day": -2.05,
-    "date": "2026-12-22",
+    "close": 104.03,
+    "prev": 103.4,
+    "day": 0.61,
+    "date": "2026-12-23",
     "history": [
-     [
-      "2026-11-11",
-      102.42
-     ],
      [
       "2026-11-12",
       102.74
@@ -903,7 +903,11 @@
      ],
      [
       "2026-12-22",
-      102.46
+      103.4
+     ],
+     [
+      "2026-12-23",
+      104.03
      ]
     ]
    }
@@ -914,12 +918,8 @@
    "name": "PEA MSCI Europe",
    "proxy": "IEUR",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF IEUR (actions européennes, coté en dollars).",
-   "day": 0.24,
+   "day": 0.67,
    "history": [
-    [
-     "2026-11-10",
-     76.13
-    ],
     [
      "2026-11-11",
      76.0
@@ -1034,7 +1034,11 @@
     ],
     [
      "2026-12-22",
-     71.42
+     71.68
+    ],
+    [
+     "2026-12-23",
+     71.96
     ]
    ],
    "holdingsDate": "2026-12-18",
@@ -1044,7 +1048,7 @@
      "s": "ASML",
      "n": "ASML",
      "w": 3.77,
-     "c": -3.2,
+     "c": 0.65,
      "sec": "Tech",
      "pays": "Pays-Bas"
     },
@@ -1052,7 +1056,7 @@
      "s": "ROG",
      "n": "Roche",
      "w": 2.22,
-     "c": 0.22,
+     "c": 1.41,
      "sec": "Santé",
      "pays": "Suisse"
     },
@@ -1060,7 +1064,7 @@
      "s": "NOVN",
      "n": "Novartis",
      "w": 1.89,
-     "c": 1.92,
+     "c": 0.9,
      "sec": "Santé",
      "pays": "Suisse"
     },
@@ -1068,7 +1072,7 @@
      "s": "SHEL",
      "n": "Shell",
      "w": 1.84,
-     "c": 2.39,
+     "c": 0.26,
      "sec": "Énergie",
      "pays": "Royaume-Uni"
     },
@@ -1076,7 +1080,7 @@
      "s": "AZN",
      "n": "AstraZeneca",
      "w": 1.81,
-     "c": 0.26,
+     "c": 1.05,
      "sec": "Santé",
      "pays": "Royaume-Uni"
     },
@@ -1084,7 +1088,7 @@
      "s": "HSBA",
      "n": "HSBC",
      "w": 1.8,
-     "c": 0.38,
+     "c": 1.42,
      "sec": "Finance",
      "pays": "Royaume-Uni"
     },
@@ -1092,7 +1096,7 @@
      "s": "NESN",
      "n": "Nestlé",
      "w": 1.73,
-     "c": 1.23,
+     "c": 1.05,
      "sec": "Conso",
      "pays": "Suisse"
     },
@@ -1100,7 +1104,7 @@
      "s": "SIE",
      "n": "Siemens",
      "w": 1.36,
-     "c": 0.68,
+     "c": 1.48,
      "sec": "Industrie",
      "pays": "Allemagne"
     },
@@ -1108,7 +1112,7 @@
      "s": "SAP",
      "n": "SAP",
      "w": 1.32,
-     "c": -1.41,
+     "c": 1.19,
      "sec": "Tech",
      "pays": "Allemagne"
     },
@@ -1116,7 +1120,7 @@
      "s": "ALV",
      "n": "Allianz",
      "w": 1.29,
-     "c": 1.67,
+     "c": 1.58,
      "sec": "Finance",
      "pays": "Allemagne"
     },
@@ -1124,7 +1128,7 @@
      "s": "TTE",
      "n": "TotalEnergies",
      "w": 1.09,
-     "c": 1.13,
+     "c": 0.25,
      "sec": "Énergie",
      "pays": "France"
     },
@@ -1132,7 +1136,7 @@
      "s": "IBE",
      "n": "Iberdrola",
      "w": 1.07,
-     "c": 1.07,
+     "c": 0.67,
      "sec": "Services publics",
      "pays": "Espagne"
     },
@@ -1140,7 +1144,7 @@
      "s": "SAN",
      "n": "Santander",
      "w": 1.05,
-     "c": 1.05,
+     "c": 0.89,
      "sec": "Finance",
      "pays": "Espagne"
     },
@@ -1148,7 +1152,7 @@
      "s": "RR",
      "n": "Rolls-Royce",
      "w": 1.04,
-     "c": 0.03,
+     "c": 1.16,
      "sec": "Industrie",
      "pays": "Royaume-Uni"
     },
@@ -1156,7 +1160,7 @@
      "s": "ULVR",
      "n": "Unilever",
      "w": 0.95,
-     "c": 1.04,
+     "c": 1.16,
      "sec": "Conso",
      "pays": "Royaume-Uni"
     },
@@ -1164,7 +1168,7 @@
      "s": "SU",
      "n": "Schneider Electric",
      "w": 0.93,
-     "c": 0.06,
+     "c": 1.81,
      "sec": "Industrie",
      "pays": "France"
     },
@@ -1172,7 +1176,7 @@
      "s": "UBSG",
      "n": "UBS",
      "w": 0.9,
-     "c": -0.05,
+     "c": 0.75,
      "sec": "Finance",
      "pays": "Suisse"
     },
@@ -1180,7 +1184,7 @@
      "s": "UCG",
      "n": "UniCredit",
      "w": 0.89,
-     "c": 0.35,
+     "c": 1.64,
      "sec": "Finance",
      "pays": "Italie"
     }
@@ -1190,15 +1194,11 @@
     "ticker": "PCEU",
     "lsId": 1371936,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 40.335,
-    "prev": 40.24,
-    "day": 0.24,
-    "date": "2026-12-22",
+    "close": 40.73,
+    "prev": 40.46,
+    "day": 0.67,
+    "date": "2026-12-23",
     "history": [
-     [
-      "2026-11-11",
-      41.14
-     ],
      [
       "2026-11-12",
       40.98
@@ -1313,7 +1313,11 @@
      ],
      [
       "2026-12-22",
-      40.335
+      40.46
+     ],
+     [
+      "2026-12-23",
+      40.73
      ]
     ]
    }
@@ -1321,89 +1325,97 @@
  ],
  "news": [
   {
-   "id": "loi",
+   "id": "pce",
    "sens": "down",
-   "titre": "Les puces chutent après le vote de la loi sur les exportations",
-   "texte": "La Chambre des représentants a adopté lundi par 331 voix contre 0 la loi sur le contrôle des exportations votée par le Sénat : interdiction des puces Blackwell vers la Chine pendant au moins 18 mois et des machines de fabrication de puces vers les entreprises des pays adversaires. Elle attend la signature de Donald Trump ; Pékin promet des contre-mesures. Lam Research −8,0 %, Applied Materials −7,6 %, AMD −7,5 %, Intel −6,0 %, Nvidia −5,0 %, Micron −4,2 %, Broadcom −4,1 %, Texas Instruments −4,1 %. Wall Street est encore ouvert.",
-   "tickers": [
-    "LRCX",
-    "AMAT",
-    "AMD",
-    "INTC",
-    "NVDA",
-    "MU",
-    "AVGO",
-    "TXN"
-   ],
+   "titre": "Inflation américaine un peu plus forte que prévu",
+   "texte": "L'indice des prix PCE, suivi de près par la Fed, monte de 3,8 % sur un an en novembre (3,7 % attendu) ; hors énergie et alimentation, 3,4 % (3,3 % attendu), au plus haut depuis fin 2023. Les marchés jugent désormais à environ 85 % probable une hausse de taux en janvier, et le taux à 10 ans reste vers 5,02 %. Les commandes de biens durables reculent de 1,6 % et les ventes de logements neufs tombent au plus bas depuis septembre 2022.",
+   "tickers": [],
    "etfs": [
     "nasdaq",
     "global"
    ],
-   "source": "ABC News, Reuters, TheStreet Pro (21-22 déc.)"
+   "source": "Reuters, Yahoo Finance, Kitco, CME FedWatch (23 déc.)"
   },
   {
-   "id": "asml",
-   "sens": "down",
-   "titre": "ASML, Samsung et TSMC touchés",
-   "texte": "ASML −3,2 % à Amsterdam, l'entreprise prévenant que la loi pourrait aggraver les pénuries de puces. Samsung Electronics −3,6 % à Séoul, les investisseurs s'interrogeant sur ses usines en Chine ; TSMC −2,3 % à Taïwan. SAP −1,4 %, la tech européenne reculant d'environ 1 %.",
+   "id": "puces",
+   "sens": "up",
+   "titre": "Les puces se stabilisent, Trump hésite",
+   "texte": "Donald Trump n'a pas encore signé la loi sur les exportations de puces ; il a dit qu'elle pourrait faire « fortement baisser » ces actions et déclencher une guerre commerciale. Broadcom +1,6 %, Nvidia +1,1 %, ASML +0,7 % ; les équipementiers restent sous pression (Lam Research −1,8 %, Applied Materials −1,7 %). Wall Street est encore ouvert.",
    "tickers": [
+    "AVGO",
+    "NVDA",
     "ASML",
-    "SMSN",
-    "TSM",
+    "LRCX",
+    "AMAT"
+   ],
+   "etfs": [
+    "nasdaq",
+    "global",
+    "europe"
+   ],
+   "source": "Wall Street Journal via Yahoo Finance, ABC News, AP (22-23 déc.)"
+  },
+  {
+   "id": "europe",
+   "sens": "up",
+   "titre": "Cinquième hausse d'affilée en Europe",
+   "texte": "Stoxx 600 +1,0 %, CAC 40 +1,1 % à 8 356 points, DAX +1,4 %, portés par les achats de fin d'année, les banques et la défense. Schneider Electric +1,8 %, UniCredit +1,6 %, Allianz +1,6 %, Siemens +1,5 %, HSBC +1,4 %, Roche +1,4 %, SAP +1,2 %.",
+   "tickers": [
+    "SU",
+    "UCG",
+    "ALV",
+    "SIE",
+    "HSBA",
+    "ROG",
     "SAP"
    ],
    "etfs": [
     "europe",
     "global"
    ],
-   "source": "IBTimes, TradingKey, MLQ.ai, Reuters (22 déc.)"
-  },
-  {
-   "id": "europe",
-   "sens": "up",
-   "titre": "L'Europe poursuit son rallye de Noël",
-   "texte": "Quatrième hausse d'affilée : CAC 40 +0,6 % à 8 267 points, DAX +0,6 %. Les banques gagnent environ 1,4 % (Santander +1,1 %, BBVA +0,9 %) et l'automobile 1,6 % après la hausse des ventes de voitures électriques en novembre. Allianz +1,7 %, Novartis +1,9 %, Nestlé +1,2 %, Unilever +1,0 %.",
-   "tickers": [
-    "SAN",
-    "BBVA",
-    "ALV",
-    "NOVN",
-    "NESN",
-    "ULVR"
-   ],
-   "etfs": [
-    "europe",
-    "global"
-   ],
-   "source": "AFP, dpa-AFX, Reuters, MLQ.ai (22 déc.)"
+   "source": "MLQ.ai, finanzen.ch, Investing.com (23 déc.)"
   },
   {
    "id": "petrole",
-   "sens": "up",
-   "titre": "Le pétrole bondit",
-   "texte": "Le baril de WTI gagne environ 3 à 4 % vers 85 dollars, au plus haut depuis le 2 décembre, après des attaques de pétroliers près d'Ormuz et une frappe près du terminal saoudien de Jazan. Shell +2,4 %, TotalEnergies +1,1 %, Exxon +1,6 %.",
+   "sens": "down",
+   "titre": "Le pétrole recule",
+   "texte": "Le Brent perd environ 3 % vers 90-91 dollars après que Donald Trump a dit n'avoir aucun projet immédiat d'action militaire contre l'Iran. L'énergie freine : Shell +0,3 %, TotalEnergies +0,3 %.",
    "tickers": [
     "SHEL",
-    "TTE",
-    "XOM"
+    "TTE"
    ],
    "etfs": [
     "europe",
     "global"
    ],
-   "source": "TheStreet Pro, MLQ.ai, squawknews (22 déc.)"
+   "source": "AP, Invezz, Quartz (23 déc.)"
   },
   {
-   "id": "confiance",
+   "id": "asie",
    "sens": "down",
-   "titre": "Le moral des Américains chute",
-   "texte": "La confiance des consommateurs américains tombe à 92,2 en décembre, contre environ 102 attendu ; l'indice des perspectives passe sous le seuil associé à un risque de récession. Le taux à 10 ans reste au-dessus de 5 %, et les marchés jugent à 85 % probable une hausse de taux de la Fed en janvier. L'inflation PCE est publiée demain.",
+   "titre": "TSMC chute, Samsung rebondit",
+   "texte": "Taïwan plonge de 3,6 % et TSMC de 3,7 % après le vote de la loi américaine et la baisse du Nasdaq la veille. À Séoul, Samsung Electronics rebondit de 1,1 % après les fortes ventes des investisseurs étrangers mardi.",
+   "tickers": [
+    "TSM",
+    "SMSN"
+   ],
+   "etfs": [
+    "global"
+   ],
+   "source": "AP, MLQ.ai, FinScans (23 déc.)"
+  },
+  {
+   "id": "noel",
+   "sens": "down",
+   "titre": "Bourses fermées pour Noël",
+   "texte": "Jeudi 24 décembre, Francfort, Zurich et Milan sont fermées, Paris et Amsterdam ne cotent que le matin et Wall Street ferme plus tôt. Vendredi 25, les marchés sont fermés.",
    "tickers": [],
    "etfs": [
+    "europe",
     "nasdaq",
     "global"
    ],
-   "source": "Reuters, IBTimes, CME FedWatch (22 déc.)"
+   "source": "MLQ.ai, Yahoo Finance (23 déc.)"
   }
  ],
  "agenda": [
@@ -2002,7 +2014,11 @@
    ],
    [
     "2026-12-22",
-    5.066
+    5.0935
+   ],
+   [
+    "2026-12-23",
+    5.1155
    ]
   ],
   "nasdaq": [
@@ -2348,7 +2364,11 @@
    ],
    [
     "2026-12-22",
-    102.46
+    103.4
+   ],
+   [
+    "2026-12-23",
+    104.03
    ]
   ],
   "europe": [
@@ -2694,7 +2714,11 @@
    ],
    [
     "2026-12-22",
-    40.335
+    40.46
+   ],
+   [
+    "2026-12-23",
+    40.73
    ]
   ],
   "cac": [
@@ -3040,7 +3064,11 @@
    ],
    [
     "2026-12-22",
-    81.7
+    81.95
+   ],
+   [
+    "2026-12-23",
+    82.48
    ]
   ],
   "sp500": [
@@ -3386,9 +3414,13 @@
    ],
    [
     "2026-12-22",
-    59.93
+    60.255
+   ],
+   [
+    "2026-12-23",
+    60.565
    ]
   ]
  },
- "enCours": "Mise à jour à 18h32 : Wall Street est encore ouvert (jusqu'à 22h) et LS Exchange cote jusqu'à 23h, les chiffres peuvent encore bouger."
+ "enCours": "Mise à jour à 18h33 : Wall Street est encore ouvert (jusqu'à 22h) et LS Exchange cote jusqu'à 23h, les chiffres peuvent encore bouger."
 }
