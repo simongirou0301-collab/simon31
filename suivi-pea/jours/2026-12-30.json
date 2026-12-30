@@ -1,0 +1,949 @@
+{
+ "date": "2026-12-30",
+ "label": "mercredi 30 décembre 2026",
+ "updatedAt": "2026-12-30T17:35:01Z",
+ "resume": "Dernière séance de l'année à Francfort, fermée dès 14h : l'Europe finit en légère hausse (SAP +1,2 %, Siemens +0,8 %) dans des volumes de fin d'année. Wall Street recule en attendant le compte rendu de la Fed, avec Nvidia et Meta à −2,2 %, tandis que les valeurs de cybersécurité bondissent (CrowdStrike +5,7 %, Palo Alto +4,8 %). Nasdaq 100 +0,8 % en euros, Monde +0,5 %, Europe +0,1 %, selon le dernier cours LS de 14h.",
+ "etfs": [
+  {
+   "id": "global",
+   "short": "Monde",
+   "name": "PEA Global (MSCI ACWI)",
+   "proxy": "ACWI",
+   "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF ACWI (même indice, coté en dollars).",
+   "day": 0.51,
+   "holdingsDate": "2026-12-24",
+   "total": "≈ 2 500 entreprises",
+   "holdings": [
+    {
+     "s": "AAPL",
+     "n": "Apple",
+     "w": 5.14,
+     "c": -0.99,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "MSFT",
+     "n": "Microsoft",
+     "w": 3.36,
+     "c": 0.27,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "NVDA",
+     "n": "Nvidia",
+     "w": 3.31,
+     "c": -2.22,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AMZN",
+     "n": "Amazon",
+     "w": 2.72,
+     "c": -0.3,
+     "sec": "Commerce",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AVGO",
+     "n": "Broadcom",
+     "w": 1.84,
+     "c": -0.47,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "GOOGL",
+     "n": "Alphabet A",
+     "w": 1.75,
+     "c": -1.26,
+     "sec": "Communication",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "META",
+     "n": "Meta",
+     "w": 1.66,
+     "c": -2.22,
+     "sec": "Communication",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "TSM",
+     "n": "TSMC",
+     "w": 1.61,
+     "c": -0.15,
+     "sec": "Tech",
+     "pays": "Taïwan"
+    },
+    {
+     "s": "GOOG",
+     "n": "Alphabet C",
+     "w": 1.38,
+     "c": -1.24,
+     "sec": "Communication",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "TSLA",
+     "n": "Tesla",
+     "w": 1.15,
+     "c": 0.12,
+     "sec": "Auto",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "LLY",
+     "n": "Eli Lilly",
+     "w": 1.1,
+     "c": -0.58,
+     "sec": "Santé",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "MU",
+     "n": "Micron",
+     "w": 0.88,
+     "c": -1.65,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "JPM",
+     "n": "JPMorgan",
+     "w": 0.84,
+     "c": -0.78,
+     "sec": "Finance",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "BRK.B",
+     "n": "Berkshire Hathaway",
+     "w": 0.84,
+     "c": 0.12,
+     "sec": "Finance",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AMD",
+     "n": "AMD",
+     "w": 0.8,
+     "c": 0.11,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "V",
+     "n": "Visa",
+     "w": 0.77,
+     "c": -0.4,
+     "sec": "Finance",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "XOM",
+     "n": "ExxonMobil",
+     "w": 0.67,
+     "c": -0.5,
+     "sec": "Énergie",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "SMSN",
+     "n": "Samsung",
+     "w": 0.65,
+     "c": -2.76,
+     "sec": "Tech",
+     "pays": "Corée du Sud"
+    },
+    {
+     "s": "JNJ",
+     "n": "Johnson & Johnson",
+     "w": 0.63,
+     "c": -0.56,
+     "sec": "Santé",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "MA",
+     "n": "Mastercard",
+     "w": 0.56,
+     "c": -0.52,
+     "sec": "Finance",
+     "pays": "États-Unis"
+    }
+   ],
+   "eur": {
+    "isin": "FR0014017NX3",
+    "ticker": "GPEA",
+    "lsId": 4996087,
+    "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
+    "close": 5.194,
+    "prev": 5.1675,
+    "day": 0.51,
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": "nasdaq",
+   "short": "Nasdaq 100",
+   "name": "PEA Nasdaq 100",
+   "proxy": "QQQ",
+   "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF QQQ (même indice, coté en dollars).",
+   "day": 0.82,
+   "holdingsDate": "2026-12-25",
+   "total": "100 entreprises",
+   "holdings": [
+    {
+     "s": "AAPL",
+     "n": "Apple",
+     "w": 7.53,
+     "c": -0.99,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "MSFT",
+     "n": "Microsoft",
+     "w": 5.2,
+     "c": 0.27,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "NVDA",
+     "n": "Nvidia",
+     "w": 5.12,
+     "c": -2.22,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AMZN",
+     "n": "Amazon",
+     "w": 4.45,
+     "c": -0.3,
+     "sec": "Commerce",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AVGO",
+     "n": "Broadcom",
+     "w": 4.27,
+     "c": -0.47,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "META",
+     "n": "Meta",
+     "w": 3.66,
+     "c": -2.22,
+     "sec": "Communication",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "SPCX",
+     "n": "SpaceX",
+     "w": 3.54,
+     "c": -2.94,
+     "sec": "Industrie",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "TSLA",
+     "n": "Tesla",
+     "w": 3.49,
+     "c": 0.12,
+     "sec": "Auto",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "MU",
+     "n": "Micron",
+     "w": 3.46,
+     "c": -1.65,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AMD",
+     "n": "AMD",
+     "w": 3.45,
+     "c": 0.11,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "WMT",
+     "n": "Walmart",
+     "w": 3.02,
+     "c": -1.05,
+     "sec": "Commerce",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "ANT",
+     "n": "Anthropic",
+     "w": 2.94,
+     "c": 1.66,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "GOOGL",
+     "n": "Alphabet A",
+     "w": 2.59,
+     "c": -1.26,
+     "sec": "Communication",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "GOOG",
+     "n": "Alphabet C",
+     "w": 2.42,
+     "c": -1.24,
+     "sec": "Communication",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "CSCO",
+     "n": "Cisco",
+     "w": 2.28,
+     "c": 2.92,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "PLTR",
+     "n": "Palantir",
+     "w": 2.08,
+     "c": 2.12,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "COST",
+     "n": "Costco",
+     "w": 2.02,
+     "c": -0.61,
+     "sec": "Commerce",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "PANW",
+     "n": "Palo Alto Networks",
+     "w": 1.78,
+     "c": 4.78,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "INTC",
+     "n": "Intel",
+     "w": 1.31,
+     "c": -0.96,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "NFLX",
+     "n": "Netflix",
+     "w": 1.17,
+     "c": -0.6,
+     "sec": "Communication",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "TXN",
+     "n": "Texas Instruments",
+     "w": 1.16,
+     "c": -0.89,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "CRWD",
+     "n": "CrowdStrike",
+     "w": 1.16,
+     "c": 5.69,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AMGN",
+     "n": "Amgen",
+     "w": 1.12,
+     "c": -0.63,
+     "sec": "Santé",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "AMAT",
+     "n": "Applied Materials",
+     "w": 1.02,
+     "c": -2.42,
+     "sec": "Tech",
+     "pays": "États-Unis"
+    },
+    {
+     "s": "LIN",
+     "n": "Linde",
+     "w": 1.01,
+     "c": -0.92,
+     "sec": "Industrie",
+     "pays": "Royaume-Uni"
+    }
+   ],
+   "eur": {
+    "isin": "FR0011871110",
+    "ticker": "PUST",
+    "lsId": 1371888,
+    "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
+    "close": 105.62,
+    "prev": 104.76,
+    "day": 0.82,
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": "europe",
+   "short": "Europe",
+   "name": "PEA MSCI Europe",
+   "proxy": "IEUR",
+   "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF IEUR (actions européennes, coté en dollars).",
+   "day": 0.12,
+   "holdingsDate": "2026-12-24",
+   "total": "≈ 400 entreprises",
+   "holdings": [
+    {
+     "s": "ASML",
+     "n": "ASML",
+     "w": 3.55,
+     "c": -0.2,
+     "sec": "Tech",
+     "pays": "Pays-Bas"
+    },
+    {
+     "s": "ROG",
+     "n": "Roche",
+     "w": 2.24,
+     "c": 0.17,
+     "sec": "Santé",
+     "pays": "Suisse"
+    },
+    {
+     "s": "SHEL",
+     "n": "Shell",
+     "w": 1.88,
+     "c": -0.03,
+     "sec": "Énergie",
+     "pays": "Royaume-Uni"
+    },
+    {
+     "s": "NOVN",
+     "n": "Novartis",
+     "w": 1.86,
+     "c": 0.15,
+     "sec": "Santé",
+     "pays": "Suisse"
+    },
+    {
+     "s": "HSBA",
+     "n": "HSBC",
+     "w": 1.81,
+     "c": 0.13,
+     "sec": "Finance",
+     "pays": "Royaume-Uni"
+    },
+    {
+     "s": "AZN",
+     "n": "AstraZeneca",
+     "w": 1.8,
+     "c": -0.04,
+     "sec": "Santé",
+     "pays": "Royaume-Uni"
+    },
+    {
+     "s": "NESN",
+     "n": "Nestlé",
+     "w": 1.74,
+     "c": 0.37,
+     "sec": "Conso",
+     "pays": "Suisse"
+    },
+    {
+     "s": "SIE",
+     "n": "Siemens",
+     "w": 1.37,
+     "c": 0.79,
+     "sec": "Industrie",
+     "pays": "Allemagne"
+    },
+    {
+     "s": "ALV",
+     "n": "Allianz",
+     "w": 1.31,
+     "c": 0.19,
+     "sec": "Finance",
+     "pays": "Allemagne"
+    },
+    {
+     "s": "SAP",
+     "n": "SAP",
+     "w": 1.3,
+     "c": 1.21,
+     "sec": "Tech",
+     "pays": "Allemagne"
+    },
+    {
+     "s": "TTE",
+     "n": "TotalEnergies",
+     "w": 1.1,
+     "c": 0.25,
+     "sec": "Énergie",
+     "pays": "France"
+    },
+    {
+     "s": "SAN",
+     "n": "Santander",
+     "w": 1.07,
+     "c": 0.22,
+     "sec": "Finance",
+     "pays": "Espagne"
+    },
+    {
+     "s": "RR",
+     "n": "Rolls-Royce",
+     "w": 1.07,
+     "c": -0.37,
+     "sec": "Industrie",
+     "pays": "Royaume-Uni"
+    },
+    {
+     "s": "IBE",
+     "n": "Iberdrola",
+     "w": 1.06,
+     "c": 0.0,
+     "sec": "Services publics",
+     "pays": "Espagne"
+    },
+    {
+     "s": "ULVR",
+     "n": "Unilever",
+     "w": 0.94,
+     "c": 0.2,
+     "sec": "Conso",
+     "pays": "Royaume-Uni"
+    },
+    {
+     "s": "SU",
+     "n": "Schneider Electric",
+     "w": 0.93,
+     "c": -0.4,
+     "sec": "Industrie",
+     "pays": "France"
+    },
+    {
+     "s": "UCG",
+     "n": "UniCredit",
+     "w": 0.9,
+     "c": 0.55,
+     "sec": "Finance",
+     "pays": "Italie"
+    },
+    {
+     "s": "AIR",
+     "n": "Airbus",
+     "w": 0.89,
+     "c": 0.29,
+     "sec": "Industrie",
+     "pays": "France"
+    }
+   ],
+   "eur": {
+    "isin": "FR0013412038",
+    "ticker": "PCEU",
+    "lsId": 1371936,
+    "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
+    "close": 41.075,
+    "prev": 41.025,
+    "day": 0.12,
+    "date": "2026-12-30"
+   }
+  }
+ ],
+ "news": [
+  {
+   "id": "fed",
+   "sens": "down",
+   "titre": "Wall Street recule avant le compte rendu de la Fed",
+   "texte": "Le S&P 500 perd environ 0,6 % à la mi-séance et presque toutes les valeurs reculent. Le compte rendu de la réunion de décembre de la Fed paraît à 20h ; les marchés jugent à environ 85 % probable une hausse de taux en janvier, et le taux à 10 ans reste vers 5,06 %. Nvidia −2,2 %, Meta −2,2 %, Alphabet −1,3 %, Apple −1,0 %. Wall Street est encore ouvert.",
+   "tickers": [
+    "NVDA",
+    "META",
+    "GOOGL",
+    "AAPL"
+   ],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ],
+   "source": "TheStreet, Reuters via Boursorama, CME FedWatch (30 déc.)"
+  },
+  {
+   "id": "cyber",
+   "sens": "up",
+   "titre": "La cybersécurité profite du vol de code chez Google",
+   "texte": "Après le vol de code des modèles Gemini d'Alphabet, les valeurs de cybersécurité grimpent : CrowdStrike +5,7 %, Palo Alto Networks +4,8 %, Okta et Datadog en forte hausse.",
+   "tickers": [
+    "CRWD",
+    "PANW"
+   ],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ],
+   "source": "TheStreet (30 déc., mi-séance)"
+  },
+  {
+   "id": "spacex",
+   "sens": "down",
+   "titre": "SpaceX recule, Anthropic progresse",
+   "texte": "Selon le New York Times, SpaceX a utilisé l'IA Claude d'Anthropic pour entraîner son modèle Grok, et Anthropic lui a coupé l'accès. SpaceX perd 2,9 %, Anthropic gagne 1,7 %.",
+   "tickers": [
+    "SPCX",
+    "ANT"
+   ],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ],
+   "source": "247wallst, Invezz (30 déc.)"
+  },
+  {
+   "id": "europe",
+   "sens": "up",
+   "titre": "L'Europe termine l'année sur une note calme",
+   "texte": "Le Stoxx 600 gagne 0,1 %, le DAX 0,35 % pour sa dernière séance de 2026 (fermée à 14h), le CAC 40 0,1 %. SAP est la meilleure valeur du DAX (+1,2 %), Siemens +0,8 %. Le pétrole recule de 2,6 % ; Shell et BP sont stables.",
+   "tickers": [
+    "SAP",
+    "SIE",
+    "SHEL",
+    "BP"
+   ],
+   "etfs": [
+    "europe",
+    "global"
+   ],
+   "source": "mlq.ai, Reuters via Boursorama (30 déc.)"
+  },
+  {
+   "id": "asie",
+   "sens": "down",
+   "titre": "Samsung rechute à Séoul",
+   "texte": "Le Kospi perd 1,2 % et Samsung Electronics 2,8 % après la baisse de Micron et des fabricants de puces américains la veille, et avec le taux américain à 10 ans au-dessus de 5 %. À Taïwan, TSMC gagne 1,6 % grâce à des achats à bon compte l'après-midi.",
+   "tickers": [
+    "SMSN",
+    "TSM"
+   ],
+   "etfs": [
+    "global"
+   ],
+   "source": "Seoul Economic Daily, Focus Taiwan (30 déc.)"
+  },
+  {
+   "id": "fetes",
+   "sens": "down",
+   "titre": "31 décembre : séance réduite",
+   "texte": "Jeudi, Francfort, Zurich et Milan sont fermées ; Paris et Londres ne cotent que le matin ; Wall Street ouvre normalement. Toutes les Bourses sont fermées le 1er janvier.",
+   "tickers": [],
+   "etfs": [
+    "europe",
+    "nasdaq",
+    "global"
+   ],
+   "source": "Newsquawk, marketopen.ing, SIFMA (30 déc.)"
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-12-30",
+   "type": "banque",
+   "titre": "Compte rendu de la Fed",
+   "texte": "Publication des minutes de la réunion de décembre, scrutées pour le rythme des hausses de taux.",
+   "tickers": [],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "type": "resultats",
+   "titre": "JPMorgan",
+   "texte": "Première grande banque à publier ses comptes annuels.",
+   "tickers": [
+    "JPM"
+   ],
+   "etfs": [
+    "global"
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "type": "resultats",
+   "titre": "TSMC",
+   "texte": "Fabricant des puces de Nvidia et Apple (date estimée).",
+   "tickers": [
+    "TSM"
+   ],
+   "etfs": [
+    "global"
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "type": "resultats",
+   "titre": "Netflix",
+   "texte": "Résultats trimestriels.",
+   "tickers": [
+    "NFLX"
+   ],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "type": "banque",
+   "titre": "Réserve fédérale (Fed)",
+   "texte": "Première décision de 2027, après la hausse de décembre.",
+   "tickers": [],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "type": "resultats",
+   "titre": "ASML",
+   "texte": "Commandes de machines pour puces.",
+   "tickers": [
+    "ASML"
+   ],
+   "etfs": [
+    "europe",
+    "global"
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "type": "resultats",
+   "titre": "Microsoft, Meta et Tesla",
+   "texte": "Trois géants publient le même soir (dates estimées).",
+   "tickers": [
+    "MSFT",
+    "META",
+    "TSLA"
+   ],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "type": "resultats",
+   "titre": "Apple",
+   "texte": "Ventes de fin d'année (date estimée).",
+   "tickers": [
+    "AAPL"
+   ],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "type": "resultats",
+   "titre": "Roche",
+   "texte": "Résultats annuels du géant suisse de la santé.",
+   "tickers": [
+    "ROG"
+   ],
+   "etfs": [
+    "europe",
+    "global"
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "type": "resultats",
+   "titre": "SAP",
+   "texte": "Résultats annuels du leader européen du logiciel (date estimée).",
+   "tickers": [
+    "SAP"
+   ],
+   "etfs": [
+    "europe",
+    "global"
+   ]
+  },
+  {
+   "date": "2027-02-01",
+   "type": "resultats",
+   "titre": "Palantir",
+   "texte": "Résultats trimestriels (date estimée).",
+   "tickers": [
+    "PLTR"
+   ],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ]
+  },
+  {
+   "date": "2027-02-02",
+   "type": "resultats",
+   "titre": "AMD",
+   "texte": "Résultats trimestriels du concurrent de Nvidia (date estimée).",
+   "tickers": [
+    "AMD"
+   ],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "type": "resultats",
+   "titre": "Alphabet",
+   "texte": "Résultats trimestriels de la maison mère de Google (date estimée).",
+   "tickers": [
+    "GOOGL",
+    "GOOG"
+   ],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "type": "resultats",
+   "titre": "Novartis",
+   "texte": "Résultats annuels du laboratoire suisse.",
+   "tickers": [
+    "NOVN"
+   ],
+   "etfs": [
+    "europe",
+    "global"
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "type": "banque",
+   "titre": "Banque centrale européenne (BCE)",
+   "texte": "Première décision de 2027 pour la zone euro.",
+   "tickers": [],
+   "etfs": [
+    "europe",
+    "global"
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "type": "resultats",
+   "titre": "Amazon",
+   "texte": "Résultats trimestriels (date estimée).",
+   "tickers": [
+    "AMZN"
+   ],
+   "etfs": [
+    "nasdaq",
+    "global"
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "type": "resultats",
+   "titre": "Eli Lilly",
+   "texte": "Résultats trimestriels du laboratoire américain (date estimée).",
+   "tickers": [
+    "LLY"
+   ],
+   "etfs": [
+    "global"
+   ]
+  },
+  {
+   "date": "2027-02-10",
+   "type": "resultats",
+   "titre": "TotalEnergies",
+   "texte": "Résultats annuels du groupe pétrolier français.",
+   "tickers": [
+    "TTE"
+   ],
+   "etfs": [
+    "europe",
+    "global"
+   ]
+  },
+  {
+   "date": "2027-02-23",
+   "type": "resultats",
+   "titre": "HSBC",
+   "texte": "Résultats annuels 2026.",
+   "tickers": [
+    "HSBA"
+   ],
+   "etfs": [
+    "europe",
+    "global"
+   ]
+  }
+ ],
+ "recap": {
+  "semaine": "du 21 au 24 décembre 2026",
+  "du": "2026-12-21",
+  "au": "2026-12-24",
+  "etfs": {
+   "global": 1.35,
+   "nasdaq": 0.16,
+   "europe": 2.31
+  },
+  "lignes": [
+   "Une semaine de Noël raccourcie : Nasdaq 100 +0,2 %, Monde +1,4 %, Europe +2,3 % (cours LS en euros, clôture du 18 au 23 décembre, LS Exchange étant fermée le 24).",
+   "Lundi, les fabricants d'équipements pour puces chutent avant le vote d'une loi américaine sur les exportations vers la Chine ; Alphabet profite de son nouveau modèle d'IA.",
+   "Mardi, la Chambre adopte la loi par 331 voix contre 0 : Nvidia perd 5 %, AMD 7,5 %, ASML 3,2 %, et le moral des ménages américains chute.",
+   "Mercredi, l'inflation PCE ressort à 3,8 %, au-dessus des attentes, ce qui conforte une hausse de taux de la Fed en janvier ; l'Europe aligne une cinquième hausse.",
+   "Jeudi, Washington et Pékin prolongent leur trêve commerciale jusqu'au 10 juillet 2027, dans une séance écourtée de Noël."
+  ],
+  "source": "Reuters, AP, Yahoo Finance, dpa-AFX, LS Exchange"
+ },
+ "indices": [
+  {
+   "id": "cac",
+   "nom": "CAC 40",
+   "etf": "Amundi CAC 40 (FR0007052782)",
+   "lsId": 288775,
+   "note": "ETF CAC 40 coté en euros sur LS Exchange (dividendes distribués, donc légèrement désavantagé)."
+  },
+  {
+   "id": "sp500",
+   "nom": "S&P 500",
+   "etf": "Amundi PEA S&P 500 (FR0011871128)",
+   "lsId": 1371891,
+   "note": "ETF S&P 500 éligible PEA, coté en euros sur LS Exchange (inclut l'effet euro/dollar)."
+  }
+ ],
+ "enCours": "Mise à jour à 18h35 : le dernier cours disponible sur LS Exchange, la bourse de Trade Republic, date de 14h ; Wall Street, qui a reculé depuis, est encore ouvert jusqu'à 22h, les chiffres peuvent encore bouger."
+}

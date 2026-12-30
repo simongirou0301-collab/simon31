@@ -2,7 +2,7 @@
  "date": "2026-12-29",
  "label": "mardi 29 décembre 2026",
  "updatedAt": "2026-12-29T17:35:41Z",
- "resume": "Séance calme de fin d'année : l'Europe termine presque à l'équilibre, portée par le pétrole (BP +2,6 %, Shell +1,3 %, TotalEnergies +1,0 %) mais freinée par la pharmacie suisse (Roche −1,0 %). Wall Street recule légèrement, pénalisé par les puces (Micron −3,5 %) et par Alphabet, victime d'un vol de code de ses modèles Gemini, tandis que Séoul et Taïwan rebondissent. Nasdaq 100 −0,1 % en euros, Monde 0,0 %, Europe −0,3 %.",
+ "resume": "Séance calme de fin d'année : l'Europe termine presque à l'équilibre, portée par le pétrole (BP +2,6 %, Shell +1,3 %, TotalEnergies +1,0 %) mais freinée par la pharmacie suisse (Roche −1,0 %). Wall Street recule légèrement, pénalisé par les puces (Micron −3,5 %) et par Alphabet, victime d'un vol de code de ses modèles Gemini, tandis que Séoul et Taïwan rebondissent. Nasdaq 100 −0,3 % en euros, Monde 0,0 %, Europe −0,3 %.",
  "etfs": [
   {
    "id": "global",
@@ -192,7 +192,7 @@
    "name": "PEA Nasdaq 100",
    "proxy": "QQQ",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF QQQ (même indice, coté en dollars).",
-   "day": -0.05,
+   "day": -0.29,
    "holdingsDate": "2026-12-25",
    "total": "100 entreprises",
    "holdings": [
@@ -402,9 +402,9 @@
     "ticker": "PUST",
     "lsId": 1371888,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 105.01,
+    "close": 104.76,
     "prev": 105.06,
-    "day": -0.05,
+    "day": -0.29,
     "date": "2026-12-29"
    }
   },
@@ -414,7 +414,7 @@
    "name": "PEA MSCI Europe",
    "proxy": "IEUR",
    "proxyNote": "Variation et courbe : cours réel en euros sur LS Exchange, la bourse utilisée par Trade Republic. Détail par entreprise : via l'ETF IEUR (actions européennes, coté en dollars).",
-   "day": -0.34,
+   "day": -0.33,
    "holdingsDate": "2026-12-24",
    "total": "≈ 400 entreprises",
    "holdings": [
@@ -568,9 +568,9 @@
     "ticker": "PCEU",
     "lsId": 1371936,
     "source": "LS Exchange (dernier cours de la journée, comme Trade Republic)",
-    "close": 41.02,
+    "close": 41.025,
     "prev": 41.16,
-    "day": -0.34,
+    "day": -0.33,
     "date": "2026-12-29"
    }
   }
@@ -944,6 +944,5 @@
    "lsId": 1371891,
    "note": "ETF S&P 500 éligible PEA, coté en euros sur LS Exchange (inclut l'effet euro/dollar)."
   }
- ],
- "enCours": "Mise à jour à 18h35 : Wall Street est encore ouvert (jusqu'à 22h) et LS Exchange cote jusqu'à 23h, les chiffres peuvent encore bouger."
+ ]
 }
